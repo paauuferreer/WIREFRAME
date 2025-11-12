@@ -1,0 +1,418 @@
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* Header*/
+
+.main-header {
+    background-color: #d13030;
+    padding: 10px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 60px;
+    color: white;
+}
+
+.header-logo {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    display: block;
+}
+
+.header-search-container {
+    display: flex;
+    align-items: center;
+    background-color: transparent;
+    padding: 5px 10px;
+    margin: 0 15px;
+    flex-grow: 1;
+    color: black;
+    max-width: 500px;
+    border: 2px solid black; 
+    border-radius: 4px; 
+}
+
+.search-icon {
+    font-size: 18px;
+    color: white;
+    margin-right: 8px;
+}
+
+.search-input {
+    border: none;
+    outline: none;
+    padding: 0;
+    font-size: 16px;
+    width: 100%;
+    background-color: transparent;
+    color: black;
+}
+
+.search-input::placeholder {
+    color: rgba(255, 255, 255, 0.7);
+}
+
+.cart-image {
+    width: 50px;
+    height: 50px;
+    margin-right: 20px;
+    display: block;
+    align: left;
+
+}
+
+.menu-dropdown {
+    background-color: transparent;
+    color: black;
+    border: 2px solid black; 
+    font-size: 16px;
+    border-radius: 4px; 
+    margin-right: 15px;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    appearance: none;
+    cursor: pointer;
+    text-align: center;
+}
+
+.menu-dropdown option {
+    background: #d13030;
+    color: black;
+}
+
+.header-nav-buttons {
+    display: flex;
+    align-items: center;
+}
+
+.nav-button {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    margin-left: 10px;
+    transition: background-color 0.2s;
+    font-size: 16px;
+    border: none;
+    background-color: transparent;
+    border: 2px solid black; 
+    padding: 10px 25px;
+    border-radius: 4px; 
+    color: black;
+}
+
+.nav-button:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+.header-profile-container {
+    margin-left: 20px;
+}
+
+.profile-image {
+    width: 75px; 
+    height: 75px; 
+    display: block;
+    object-fit: contain;
+}
+
+/* Contenedor del Banner Principal */
+
+.christmas-banner {
+    width: 100%;
+     height: 600px; 
+    position: relative; 
+    overflow: hidden; 
+}
+
+.christmas-banner-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; 
+}
+
+
+
+.main-content-area {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 40px;
+    gap: 30px;
+    align-items: flex-start;
+    background-color: white;
+}
+
+.sidebar-filters {
+    width: 220px;
+    font-size: 20px;
+    padding-right: 20px;
+}
+
+.filter-group {
+    margin-bottom: 50px;
+    margin-top: 50px;
+}
+
+.filter-title {
+    font-weight: bold;
+    font-size: 18px;
+    margin-bottom: 8px;
+}
+
+.filter-link {
+    margin: 4px 0;
+    cursor: pointer;
+}
+
+.center-filters {
+    flex-grow: 1;
+    max-width: 350px;
+}
+
+.brand-search-container {
+    display: flex;
+    align-items: center;
+    border: 1px solid #aaa;
+    border-radius: 4px;
+    padding: 8px 10px;
+    background-color: white;
+    margin-bottom: 20px;
+}
+
+.search-icon-small {
+    color: #444;
+    margin-right: 8px;
+    font-size: 22px;
+}
+
+.brand-search-input {
+    border: none;
+    outline: none;
+    width: 100%;
+    font-size: 20px;
+    font-family: Arial, sans-serif;
+}
+
+.brand-list {
+    display: flex;
+    flex-direction: column;
+}
+
+.brand-checkbox {
+    display: flex;
+    align-items: center;
+    margin-bottom: 12px;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.brand-checkbox input[type="checkbox"] {
+    margin-right: 10px;
+    transform: scale(1.1);
+}
+
+.login-form-container {
+    width: 500px;
+    padding: 25px;
+    
+}
+
+.login-title {
+    font-size: 26px;
+    margin-bottom: 12px;
+    font-weight: normal;
+}
+
+.login-instruction {
+    font-size: 16px;
+    margin-bottom: 18px;
+    font-weight: bold;
+
+}
+
+.login-input {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 25px;
+    border: 2px solid #999;
+    border-radius: 4px;
+    box-shadow: 0 0 3px rgba(0, 0, 0, 0.2);
+    box-sizing: border-box;
+    font-size: 18px;
+    font-family: Arial, sans-serif;
+}
+
+.continue-button {
+    width: 100%;
+    background-color: #f7d900;
+    border: 1px solid #f0c14b;
+    color: #111;
+    padding: 12px 0;
+    font-size: 18px;
+    border-radius: 25px;
+    cursor: pointer;
+    font-weight: bold;
+    font-family: Arial, sans-serif;
+}
+
+.product-section-container {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    margin-top: 30px;
+    border-top: 1px solid #ddd;
+    border-bottom: 1px solid #ddd;
+    background-color: #e6e9ff;
+}
+
+.product-column {
+    flex: 1 1 50%;
+    padding: 20px;
+    min-height: 800px;
+}
+
+.best-sellers-column {
+    border-right: 1px solid #ddd;
+}
+
+.column-title {
+    text-align: center;
+    font-size: 28px;
+    font-weight: bold;
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+}
+
+.product-card {
+    display: flex; /* Ahora la tarjeta es un flex container */
+    margin-bottom: 20px;
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.05);
+    background-color: white;
+}
+
+/* Contenedor para la imagen y el botón del carrito */
+.product-image-info-wrapper {
+    flex: 0 0 50%; /* Ocupa la mitad izquierda */
+    display: flex;
+    flex-direction: column; /* Para apilar imagen y botón */
+    align-items: center; /* Centra la imagen y el botón */
+    padding: 15px;
+    box-sizing: border-box;
+    border-right: 1px solid #ddd; /* Separador vertical */
+}
+
+.product-image-box {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 10px; /* Espacio entre imagen y botón */
+}
+
+.product-image {
+    max-width: 100%;
+    max-height: 180px;
+    height: auto;
+    display: block;
+}
+
+/* Caja de detalles (descripción y precio) - Ocupa la mitad derecha */
+.product-details-box {
+    flex: 1; /* Ocupa el espacio restante */
+    padding: 15px;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    justify-content: center; /* Centra el contenido verticalmente */
+    text-align: center; /* Centra el texto horizontalmente */
+}
+
+.light-bg {
+    background-color: #e6e9ff;
+}
+
+.dark-bg {
+    background-color: #d1c1ff;
+}
+
+.product-description {
+    font-size: 14px;
+    color: #333;
+    margin-top: 0;
+    margin-bottom: 15px;
+    line-height: 1.4;
+}
+
+.product-price-info {
+    margin-bottom: 10px;
+    text-align: center; /* Centra el contenido del precio/descuento */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.price-display-wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 5px;
+}
+
+.discount-box {
+    background-color: #cc0c39; /* Fondo rojo */
+    color: white;
+    font-weight: bold;
+    padding: 2px 5px;
+    font-size: 14px; /* Aumentado ligeramente para mejor lectura */
+    margin-bottom: 5px; /* Espacio sobre el precio */
+    line-height: 1;
+}
+
+.price {
+    color: black; /* Precio en negro */
+    font-size: 30px; /* Tamaño del precio más grande */
+    font-weight: bold;
+    line-height: 1;
+}
+
+.euro {
+    font-size: 16px;
+    position: relative;
+    top: -10px; /* Desplaza el euro y los céntimos hacia arriba */
+    margin-left: -4px;
+    font-weight: bold;
+}
+
+.recommended-price {
+    font-size: 12px;
+    color: #555;
+    margin: 0;
+}
+
+.info-icon {
+    font-size: 10px;
+    border: 1px solid #555;
+    border-radius: 50%;
+    padding: 0 4px;
+    margin-left: 2px;
+    line-height: 1;
+    display: inline-block;
+}
+
+/* Botón Añadir al Carrito */
+.add-to-cart-button {
+    width: 40%; /* Ancho ajustado para que no ocupe 100% y se centre */
+    background-color: #9370db;
+    color: white;
+    border: none;
+    padding: 10px 0;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s;
+    border-radius: 10px; /* Bordes redondeados */
+}

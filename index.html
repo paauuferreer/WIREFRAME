@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wireframe Amadon</title>
+    <link rel="stylesheet" href="style.css"> 
+</head>
+<body>
+    <header class="main-header">
+    <div class="header-logo-container">
+        <img src="fotos/1.png" alt="Logo" class="header-logo">
+    </div>
+
+    <div class="header-search-container">
+        <label for="search-input" class="search-icon">🔍</label>
+        <input type="text" id="search-input" placeholder="Search" class="search-input">
+    </div>
+
+    <div class="header-cart-container">
+        <img src="fotos/2.png" alt="Carrito de Compras" class="cart-image">
+    </div>
+
+    <div class="header-menu-container">
+        <select class="menu-dropdown">
+            <option value="top">Top</option>
+            <option value="category1">Categoría 1</option>
+            <option value="category2">Categoría 2</option>
+        </select>
+    </div>
+
+    <nav class="header-nav-buttons">
+        <a href="#" class="nav-button">Inicio</a>
+        <a href="#" class="nav-button">Nuevos</a>
+    </nav>
+
+    <div class="header-profile-container">
+        <img src="fotos/3.png" alt="Perfil de Usuario" class="profile-image">
+    </div>
+     </header>
+     <main class="main-content">
+    <div class="christmas-banner">
+        <img src="fotos/4.png" alt="Regalos Navideños" class="christmas-banner-image">
+        </div>
+    </main>
+        <section class="main-content-area">
+    <aside class="sidebar-filters">
+        <div class="filter-group">
+            <p class="filter-link">Hasta $10</p>
+            <p class="filter-link">$10 a $15</p>
+            <p class="filter-link">$15 a $20</p>
+            <p class="filter-link">$20 y Más</p>
+        </div>
+
+        <div class="filter-group">
+            <h3 class="filter-title">Ofertas y descuentos</h3>
+            <p class="filter-link">Oferta del día</p>
+            <p class="filter-link">Todos los descuentos</p>
+        </div>
+    </aside>
+
+    <div class="center-filters">
+        <div class="brand-search-container">
+            <span class="search-icon-small">🔍</span>
+            <input type="text" placeholder="Buscar marcas" class="brand-search-input">
+        </div>
+
+        <div class="brand-list">
+            <label class="brand-checkbox"><input type="checkbox" name="brand"> Nintendo</label>
+            <label class="brand-checkbox"><input type="checkbox" name="brand"> Turtle Beach</label>
+            <label class="brand-checkbox"><input type="checkbox" name="brand"> Samsung</label>
+            <label class="brand-checkbox"><input type="checkbox" name="brand"> Microsoft</label>
+            <label class="brand-checkbox"><input type="checkbox" name="brand"> GIGABYTE</label>
+            <label class="brand-checkbox"><input type="checkbox" name="brand"> ASTRO Gaming</label>
+            <label class="brand-checkbox"><input type="checkbox" name="brand"> Amazon</label>
+        </div>
+    </div>
+
+    <div class="login-form-container">
+        <h2 class="login-title">Iniciar sesión</h2>
+        <p class="login-instruction">Ingresa un número de celular o correo electrónico</p>
+        <form class="login-form">
+            <input type="text" class="login-input">
+            <button type="submit" class="continue-button">Continuar</button>
+        </form>
+    </div>
+    </section>
+    <div class="product-section-container">
+    <section class="product-column best-sellers-column">
+        <h2 class="column-title">Los Más Vendidos</h2>
+
+        <div class="product-card">
+            <div class="product-image-info-wrapper">
+                <div class="product-image-box">
+                    <img src="fotos/5.png" alt="PC Gaming" class="product-image">
+                </div>
+                <button class="add-to-cart-button">Agregar al carrito</button>
+            </div>
+            <div class="product-details-box light-bg">
+                <p class="product-description">Soundcore by Anker Space Q45 Auriculares adaptativos con cancelación de ruido activa, reducen el ruido hasta en un 98%</p>
+                <div class="product-price-info">
+                    <span class="discount">-31 %</span>
+                    <span class="price">109<span class="euro"> 99</span>€</span>
+                    <p class="recommended-price">Precio recomendado: 159,99€ <span class="info-icon">ⓘ</span></p>
+                </div>
+            </div>
+        </div>
+
+        <div class="product-card">
+            <div class="product-image-info-wrapper">
+                <div class="product-image-box">
+                    <img src="fotos/7.png" alt="Drone con Cámara" class="product-image">
+                </div>
+                <button class="add-to-cart-button">Agregar al carrito</button>
+            </div>
+            <div class="product-details-box dark-bg">
+                <p class="product-description">Drone con Cámara 1080P, 3 Modos de Velocidad, Mantenimiento de Altitud</p>
+                <div class="product-price-info">
+                    <span class="discount">-31 %</span>
+                    <span class="price">109<span class="euro"> 99</span>€</span>
+                    <p class="recommended-price">Precio recomendado: 159,99€ <span class="info-icon">ⓘ</span></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="product-column best-offers-column">
+        <h2 class="column-title">Las mejores ofertas</h2>
+
+        <div class="product-card">
+            <div class="product-image-info-wrapper">
+                <div class="product-image-box">
+                    <img src="fotos/6.png" alt="Auriculares Anker" class="product-image">
+                </div>
+                <button class="add-to-cart-button">Agregar al carrito</button>
+            </div>
+            <div class="product-details-box light-bg">
+                <p class="product-description">Soundcore by Anker Space Q45 Auriculares adaptativos con cancelación de ruido activa, reducen el ruido hasta en un 98%</p>
+                <div class="product-price-info">
+                    <span class="discount">-31 %</span>
+                    <span class="price">109<span class="euro"> 99</span>€</span>
+                    <p class="recommended-price">Precio recomendado: 159,99€ <span class="info-icon">ⓘ</span></p>
+                </div>
+            </div>
+        </div>
+
+        <div class="product-card">
+            <div class="product-image-info-wrapper">
+                <div class="product-image-box">
+                    <img src="fotos/6.png" alt="Auriculares Anker" class="product-image">
+                </div>
+                <button class="add-to-cart-button">Agregar al carrito</button>
+            </div>
+            <div class="product-details-box dark-bg">
+                <p class="product-description">Drone con Cámara 1080P, 3 Modos de Velocidad, Mantenimiento de Altitud, 3D Flip, Fotografía Gesto, APP Control</p>
+                <div class="product-price-info">
+                    <span class="discount">-31 %</span>
+                    <span class="price">109<span class="euro"> 99</span>€</span>
+                    <p class="recommended-price">Precio recomendado: 159,99€ <span class="info-icon">ⓘ</span></p>
+                </div>
+            </div>
+        </div>
+    </section>
+</div>
+</body>
+</html>
